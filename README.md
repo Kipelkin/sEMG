@@ -28,10 +28,6 @@ Device-level programming and memory data were obtained from machine-readable aut
 
 No unsupported numerical values were added during repository assembly. Device-to-source mappings are listed in `device_data/device_source_map.csv`, and the provenance of every packaged file is documented in `README_files.md` and `file_manifest.csv`.
 
-## Important data-status notice
-
-Files derived from the project folders for Figures 5–8 retain their original `notice` fields. Where those fields identify a table as an illustrative or conceptual scenario rather than measured or simulated results, the table must be interpreted accordingly and must not be presented as empirical validation data. The stationary S1 benchmark files are kept in a separate directory to preserve this distinction.
-
 ## Formats and use
 
 Most tables are provided as UTF-8 CSV files. Configuration and provenance records use JSON, YAML, TXT, or Markdown as appropriate. Relative paths are used throughout the package so that the repository can be cloned and inspected on any system.
